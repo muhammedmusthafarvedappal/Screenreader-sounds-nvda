@@ -1,0 +1,27 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Huawei Sound Schemes</title></head><body>
+<h1>Huawei Sound Schemes</h1>
+<p>Plays the sounds of the Huawei screen reader while you use NVDA: when the focus or the navigator object moves to a control, when you toggle a check box or press a button, when you type in an edit field, when menus open and close, and when alerts or notifications appear. In browse mode (web pages, documents) the sound follows the element NVDA reads.</p>
+<h2>Choosing a scheme</h2>
+<p>Open NVDA menu &gt; Preferences &gt; Settings and go to the last category, <strong>Huawei Sound Schemes</strong>.</p>
+<ul>
+<li>In the list of sound schemes use the arrow keys to move; a sample sound plays. Press Space to check the scheme you want. Only one scheme is active at a time.</li>
+<li>Press Tab to reach the volume slider.</li>
+<li>Press OK: the scheme starts working immediately.</li>
+</ul>
+<p>Schemes: Classic, Concise, Fashion 2, Customer 1, Customer 2, Customer 3. (The MIDI based "Fashion" scheme of the phone is not included.) Some schemes are intentionally silent for some events, for example Concise has no sound for typing or alerts.</p>
+<h2>Shortcut</h2>
+<p>NVDA+Shift+Control+H turns the sound schemes on or off. You can change it in Input gestures, category Huawei Sound Schemes.</p>
+<h2>Which sound plays when</h2>
+<ul>
+<li>Buttons, check boxes, radio buttons, menu items, tabs, combo boxes: "actionable" sound (focus sound in schemes without one).</li>
+<li>Links: link sound. Unavailable controls: hover sound. Lists, tables, toolbars, dialogs: enter sound.</li>
+<li>Check box toggled or button pressed: click sound. Typing in edit fields: text-changed sound. Slider or scroll bar changed: scroll sound.</li>
+<li>Menu opened: enter sound (context menu: long-click sound). Menu closed: exit sound. Alerts and notifications: notification sound.</li>
+</ul>
+<p>The sounds are taken from the Huawei screen reader and belong to Huawei; use them for personal purposes. Home page: <a href="https://t.me/nvda11blindsexp11">https://t.me/nvda11blindsexp11</a></p>
+<h2>Version 1.1.0</h2>
+<ul>
+<li><strong>Volume of each sound.</strong> In NVDA settings, Huawei Sound Schemes, choose a <em>Sound event</em> (for example "Moving to a link" or "Typing in an edit field") and set its own volume in percent (100 = normal, 0 = silent, up to 200). The sound is played as a preview while you change it.</li>
+<li><strong>Faster.</strong> The sounds of the chosen scheme are read into memory when NVDA starts, and they are played from a separate thread, so a sound never holds back the speech.</li>
+</ul>
+</body></html>
